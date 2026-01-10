@@ -32,7 +32,13 @@ This project was built to showcase a modern, end-to-end AI engineering stack.
 * **📚 GenAI Knowledge Base (RAG):** A 13-document medical knowledge base (built from `StatPearls` and `JAMA` reviews) is stored in a `ChromaDB` vector store. The **Gemini API** synthesizes this information to provide concise, relevant summaries for each diagnosis.
 * **🧩 Microservice Architecture:** A decoupled, high-performance **FastAPI backend** (for all AI/RAG logic) and a responsive **Streamlit frontend** (for the UI).
 * **🐳 Container-Ready:** The entire application stack (API and Frontend) is fully containerized with **Docker** and orchestrated with **Docker Compose**.
-* **✅ Professionally Tested:** The API backend is validated by a comprehensive **Pytest** suite of 114 tests, achieving **96% code coverage** on the main API logic.
+* **✅ Professionally Tested:** The API backend is validated by a comprehensive **Pytest** suite of 114 tests, achieving **97% code coverage** on the main API logic.
+
+---
+
+## 🔬 Methodology
+
+**Explainable AI (Grad-CAM):** To ensure clinical trust, we implemented Gradient-weighted Class Activation Mapping (Grad-CAM). We register forward and backward hooks on the final dense block of the DenseNet-121. By computing the gradients of the target pathology class (e.g., "Pneumonia") with respect to the feature maps, we derive a weighted activation map that localizes the region of interest.
 
 ---
 
