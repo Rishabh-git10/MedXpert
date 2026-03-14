@@ -286,7 +286,7 @@ if uploaded_file is not None:
         st.session_state.original_image = Image.open(uploaded_file)
         st.session_state.expanded_finding = None
 
-    st.image(st.session_state.original_image, caption="📷 Uploaded X-ray", width=400)
+    st.image(st.session_state.original_image, caption="📷 Uploaded X-ray", width=500)
 
     # -----------------------------------------------------------------
     # Run Diagnosis
@@ -343,7 +343,7 @@ if uploaded_file is not None:
 
         # Original image
         with tabs[0]:
-            st.image(st.session_state.original_image, caption="Original X-ray")
+            st.image(st.session_state.original_image, caption="Original X-ray", width=500)
 
         # Grad-CAM overlays
         for idx, (finding_name, heatmap_b64) in enumerate(
@@ -351,7 +351,7 @@ if uploaded_file is not None:
         ):
             with tabs[idx]:
                 heatmap_image = decode_heatmap(heatmap_b64)
-                st.image(heatmap_image, caption=f"AI Focus: {finding_name}")
+                st.image(heatmap_image, caption=f"AI Focus: {finding_name}", width=500)
 
     # -----------------------------------------------------------------
     # Medical Knowledge Summaries

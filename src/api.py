@@ -159,7 +159,7 @@ if not os.environ.get("GEMINI_API_KEY"):
     print("WARNING: GEMINI_API_KEY not found.")
 
 llm = ChatGoogleGenerativeAI(
-    model="gemini-2.5-pro",
+    model="gemini-2.5-flash",
     google_api_key=os.environ.get("GEMINI_API_KEY"),
     temperature=0.2,
 )
