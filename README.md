@@ -2,9 +2,12 @@
 
 ![Project Status: Complete](https://img.shields.io/badge/status-complete-green)
 [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](https://www.python.org "Python 3.11")
-[![Tests: 114 Total (100% pass rate)](https://img.shields.io/badge/Tests-113%2F114%20Passed-brightgreen.svg)](https://docs.pytest.org "Pytest")
+[![Tests: 114 Total (100% pass rate)](https://img.shields.io/badge/Tests-114%2F114%20Passed-brightgreen.svg)](https://docs.pytest.org "Pytest")
 [![Coverage 97% (API)](https://img.shields.io/badge/Coverage-97%25%20(API)-green.svg)](https://coverage.readthedocs.io "Coverage")
 [![Docker Ready](https://img.shields.io/badge/Docker-Ready-blue.svg?logo=docker&logoColor=white)](https://www.docker.com "Docker")
+[![Hugging Face Spaces](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Spaces-blue)](https://huggingface.co/spaces/doubledecker/MedXpert)
+
+**Live Demo:** [Try MedXpert on Hugging Face Spaces](https://huggingface.co/spaces/doubledecker/MedXpert)
 
 MedXpert is a full-stack, end-to-end medical imaging system that performs real medical reasoning.
 
@@ -12,7 +15,7 @@ It performs a complete diagnostic workflow:
 - **Automatically classifies** X-ray view (Frontal or Lateral)
 - **Diagnoses** 14 thoracic pathologies using a specialist model
 - **Explains** its predictions with Grad-CAM heatmaps
-- **Generates** expert-level clinical summaries for each finding using a Gemini-powered RAG pipeline
+- **Generates** clinical summaries for each finding using a Gemini-powered RAG pipeline
 
 This system is built as a production-ready microservice with a dedicated API backend and a Streamlit UI frontend.
 
